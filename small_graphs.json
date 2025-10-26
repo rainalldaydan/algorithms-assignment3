@@ -1,0 +1,25 @@
+{
+  "graphs": [
+    {
+      "id": 1,
+      "nodes": ["A", "B", "C", "D"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 4},
+        {"from": "A", "to": "C", "weight": 1},
+        {"from": "B", "to": "C", "weight": 2},
+        {"from": "B", "to": "D", "weight": 5},
+        {"from": "C", "to": "D", "weight": 3}
+      ]
+    },
+    {
+      "id": 2,
+      "nodes": ["X", "Y", "Z", "W"],
+      "edges": [
+        {"from": "X", "to": "Y", "weight": 2},
+        {"from": "X", "to": "Z", "weight": 3},
+        {"from": "Y", "to": "Z", "weight": 1},
+        {"from": "Z", "to": "W", "weight": 4}
+      ]
+    }
+  ]
+}
